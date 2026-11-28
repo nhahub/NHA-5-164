@@ -1,0 +1,23 @@
+{
+  ".pytest_cache/.gitignore": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+  ".pytest_cache/CACHEDIR.TAG": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+  ".pytest_cache/README.md": "4cd65a169d4650afd5b876b6d8db71734338c07844dca8e234d5bc5387f44e12",
+  ".pytest_cache/v/cache/nodeids": "19650bd261cbb9b61a7f325a28a400fa5c7696349568adc6510f0a35992cb7c5",
+  "configs/schema.json": "0acfbd1f4fc3a3dcc0a85e3f2931c6c8ae8254f51fab29cd6706ce1e87d92257",
+  "data/processed/test.csv": "6548f3cd0bb215951956ff8fe135990d0c4c89d39fdb62278f8e90857e8e46a2",
+  "data/processed/train.csv": "9755109a48d0d1affc4d1617ceb6d4a11d4fa98a57e3e909982140028588432a",
+  "data/processed/val.csv": "e4f6f89d188cdb5ca0da1c77c9f90f87907912aa3e6601c32fe42db978e2a8ff",
+  "data/raw/telco_churn.csv": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+  "data/README.md": "25e531d1604bcf9cfe258eb7325e6b71155cf395ea681ccda3d6e62adc70f18b",
+  "notebooks/01_eda_tasneem.ipynb": "b8dca256db1feffa3bad3dd1aed717fb7abb2de05fa0af34a2188c5c3454e247",
+  "src/data/preprocess.py": "8c2f38911e4f2bf3a6235e2799c43b25e1b9ef00a9b43a26083f398ed3fd4d70",
+  "src/data/validate.py": "7098466bd0c62389dbe5468cff0b64a96dcb79dc4f71bee4b695ff9bc43bae73",
+  "src/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/data/__pycache__/preprocess.cpython-313.pyc": "ac53f44d5e210fdffe78423e70fd2ee19e8c5365b7a4928d97f45b54751da5f2",
+  "src/data/__pycache__/validate.cpython-313.pyc": "1da0dc58a0b28099f8f11492b1701b29dfd6d622aa4230b438bcd8a71aee1f1f",
+  "src/data/__pycache__/__init__.cpython-313.pyc": "480a2762c788dba19f129fcdc58eb44c7b4284c28245489ac18bcd58e3669444",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/__pycache__/__init__.cpython-313.pyc": "1ceb0239d2204470f8fefb8b930a69df7d38bbc019be22b2d882c615cb3c8c0f",
+  "tests/test_data.py": "49a0965cd77288c518f002d920dfc97d5745e6f7fb2e61a6a889ea2820089c15",
+  "tests/__pycache__/test_data.cpython-313-pytest-9.1.1.pyc": "c22553b1b070a547f944c73bb928b877fdc83d4b9603ba0ca564c26f8b839345"
+}

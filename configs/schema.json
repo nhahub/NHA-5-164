@@ -1,0 +1,154 @@
+
+{
+  "dataset_name": "IBM Telco Customer Churn",
+  "description": "Schema for the original Telco Customer Churn dataset before preprocessing.",
+  "total_rows": 7043,
+  "total_columns": 21,
+  "identifier_column": "customerID",
+  "target_column": "Churn",
+  "target_values": ["No", "Yes"],
+  "columns": {
+    "customerID": {
+      "type": "string",
+      "role": "identifier",
+      "nullable": false
+    },
+    "SeniorCitizen": {
+      "type": "integer",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": [0, 1]
+    },
+    "tenure": {
+      "type": "integer",
+      "role": "feature",
+      "nullable": false,
+      "minimum": 0,
+      "maximum": 72
+    },
+    "MonthlyCharges": {
+      "type": "number",
+      "role": "feature",
+      "nullable": false,
+      "minimum": 18.25,
+      "maximum": 118.75
+    },
+    "TotalCharges": {
+      "type": "number",
+      "role": "feature",
+      "nullable": false,
+      "cleaning_rule": "Convert whitespace-only values to 0.0 when tenure is 0."
+    },
+    "gender": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Male", "Female"]
+    },
+    "Partner": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No"]
+    },
+    "Dependents": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No"]
+    },
+    "PhoneService": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No"]
+    },
+    "MultipleLines": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No", "No phone service"]
+    },
+    "InternetService": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Fiber optic", "No", "DSL"]
+    },
+    "OnlineSecurity": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No", "No internet service"]
+    },
+    "OnlineBackup": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No", "No internet service"]
+    },
+    "DeviceProtection": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No", "No internet service"]
+    },
+    "TechSupport": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No", "No internet service"]
+    },
+    "StreamingTV": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No", "No internet service"]
+    },
+    "StreamingMovies": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No", "No internet service"]
+    },
+    "Contract": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Two year", "Month-to-month", "One year"]
+    },
+    "PaperlessBilling": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": ["Yes", "No"]
+    },
+    "PaymentMethod": {
+      "type": "string",
+      "role": "feature",
+      "nullable": false,
+      "allowed_values": [
+        "Electronic check",
+        "Bank transfer (automatic)",
+        "Credit card (automatic)",
+        "Mailed check"
+      ]
+    },
+    "Churn": {
+      "type": "string",
+      "role": "target",
+      "nullable": false,
+      "allowed_values": ["No", "Yes"],
+      "encoding": {
+        "No": 0,
+        "Yes": 1
+      }
+    }
+  },
+  "preprocessing_rules": {
+    "remove_identifier_from_model_features": true,
+    "convert_target_to_binary": true,
+    "handle_missing_total_charges": true,
+    "fit_preprocessing_only_on_training_data": true
+  }
+}

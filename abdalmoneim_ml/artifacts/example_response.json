@@ -1,0 +1,11 @@
+[
+  {
+    "row": 1,
+    "churn_probability": 0.20670137979021821,
+    "churn_prediction": 0,
+    "threshold": 0.3290680662655575,
+    "selected_model": "random_forest"
+  }
+
+]
+   
