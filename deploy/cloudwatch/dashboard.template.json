@@ -1,0 +1,104 @@
+{
+  "widgets": [
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 0,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "view": "timeSeries",
+        "stacked": false,
+        "metrics": [
+          [
+            "AWS/EC2",
+            "CPUUtilization",
+            "InstanceId",
+            "__EC2_INSTANCE_ID__"
+          ]
+        ],
+        "region": "us-east-1",
+        "period": 300,
+        "stat": "Average",
+        "title": "EC2 CPU Utilization (%)",
+        "yAxis": {
+          "left": {
+            "min": 0,
+            "max": 100
+          }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 0,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "view": "timeSeries",
+        "stacked": false,
+        "metrics": [
+          [
+            "CustomerChurn/API",
+            "RequestCount"
+          ]
+        ],
+        "region": "us-east-1",
+        "period": 60,
+        "stat": "Sum",
+        "title": "API Request Count"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 6,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "view": "timeSeries",
+        "stacked": false,
+        "metrics": [
+          [
+            "CustomerChurn/API",
+            "ServerErrors"
+          ]
+        ],
+        "region": "us-east-1",
+        "period": 60,
+        "stat": "Sum",
+        "title": "API Server Errors (HTTP 5xx)"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 6,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "view": "timeSeries",
+        "stacked": false,
+        "metrics": [
+          [
+            "AWS/EC2",
+            "NetworkIn",
+            "InstanceId",
+            "__EC2_INSTANCE_ID__"
+          ],
+          [
+            "AWS/EC2",
+            "NetworkOut",
+            "InstanceId",
+            "__EC2_INSTANCE_ID__"
+          ]
+        ],
+        "region": "us-east-1",
+        "period": 300,
+        "stat": "Sum",
+        "title": "EC2 Network Traffic"
+      }
+    }
+  ]
+}

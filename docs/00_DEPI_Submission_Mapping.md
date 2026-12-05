@@ -13,7 +13,7 @@ The 14-page `Project DocumentationWith Info-Graph.pdf` is the supplied version t
 
 **Project Team Leader:** Ammar Mobark (Deployment & Monitoring).  
 **DEPI Track:** AWS & ML Engineer.  
-**Presentation and infographic status:** The team confirms that both final assets are completed and comply with the supplied DEPI specifications. The actual files still need to be confirmed as committed to the scholarship repository.
+**Presentation and infographic status:** The team confirms that both final assets are completed and comply with the supplied DEPI specifications. The actual files are ready according to the team leader and will be committed after the source-code and documentation audit.
 
 ## 1. Required final handover items
 
@@ -113,8 +113,8 @@ The older R5 document labels this phase `Lecturer Review`; the updated Project D
 ## 9. DEPI-specific instructions from the trainee guide
 
 - Project groups must have 4-6 members unless an exception is approved. The recorded team has four members, which falls within the stated range.
-- A Project Team Leader must be designated as the team's representative and submitter. The team confirms Ammar (Deployment & Monitoring) as Project Team Leader.
-- The supplied guide says the company creates each project repository under the official Skills Dynamix organization account and says not to upload to a personal GitHub account. The known repository URL is under the `nhahub` owner. Verify in writing that this is the assigned Skills Dynamix organization repository; if it is not, request the correct organization repository/invitation before final handover.
+- A Project Team Leader must be designated as the team's representative and submitter. The team confirms Ammar Mobark (Deployment & Monitoring) as Project Team Leader.
+- The supplied guide says the company creates each project repository under the official Skills Dynamix organization account and says not to upload to a personal GitHub account. The team leader confirms that `nhahub/NHA-5-164` is the assigned scholarship repository. Use this repository as the required submission destination.
 - The final presentation is reported by the team as complete and compliant; it must show each member's completed work and responsibility. Commit the actual file to the approved repository.
 - The supplied roadmap graphic identifies: Team Formation & Planning (Week 5), Instructor Review (Week 7), Requirements Gathering (Weeks 9-10), Analysis & Design (from Week 12), Implementation, Testing, and Release & Final Presentation (Week 21).
 

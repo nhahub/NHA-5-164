@@ -24,7 +24,7 @@ Browser → HTTPS/DNS → Nginx on EC2 → static frontend or `/api/` reverse pr
 
 ## 3. Deployment steps — conceptual release procedure
 
-The following describes the release flow. Use the project's actual scripts/commands in the repository as the authoritative command reference; exact commands are intentionally not fabricated here.
+The public site is accessed over HTTPS through Nginx. Nginx serves the static frontend and forwards `/api/` requests to FastAPI at `127.0.0.1:8000`; the API port is an internal host service and should not be exposed to the public internet. The following describes the release flow. Use the project's actual scripts/commands in the repository as the authoritative command reference; exact commands are intentionally not fabricated here.
 
 1. Review source changes and confirm the model artifact and input schema are compatible.
 2. Run available unit and integration tests.
@@ -52,7 +52,7 @@ The exact local run commands and dependency installation steps must be copied fr
 - A valid synthetic input returns an expected response.
 - CloudWatch log group receives recent events.
 - Dashboard metrics are populated.
-- Security group exposes only intended public ports; verify port 8000 is not public.
+- Security group exposes only intended public web ports (HTTP/HTTPS); verify inbound TCP/8000 is not publicly accessible. The container should preferably bind host port 8000 to `127.0.0.1`.
 - Certificate renewal configuration remains active.
 
 ## 6. Stop / cost-control procedure

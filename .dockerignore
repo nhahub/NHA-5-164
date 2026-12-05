@@ -1,0 +1,27 @@
+# Version control and local environments
+.git
+.venv
+.venv_*
+.venv_old
+.venv_py310
+.venv_pipeline
+.pytest_cache
+__pycache__
+**/__pycache__
+*.py[cod]
+
+# Local secrets and credentials
+.aws
+.env
+*.pem
+*.key
+
+# Not needed by the inference container
+data/
+notebooks/
+tests/
+docs/
+pipelines/
+scripts/
+configs/
+*.ipynb

@@ -1,6 +1,6 @@
 # Customer Churn Prediction & MLOps on AWS - DEPI Submission Documentation
 
-**Documentation package version:** 3.1  
+**Documentation package version:** 3.2  
 **Prepared:** 5 December 2026  
 **Project:** Customer Churn Prediction & MLOps on AWS  
 **Scholarship repository (confirmed by the team leader):** https://github.com/nhahub/NHA-5-164  
@@ -19,18 +19,18 @@ It covers the written project documentation from planning through design, implem
 3. **Project infographic** - exactly one landscape 16:9 slide image, minimum 1920 x 1080, following `07_Final_Delivery/Infographic_Compliance_Checklist.md`.
 4. **Project documentation** - this `docs/` folder, including the filled official proposal form.
 
-The team leader confirms that the final presentation and infographic are already completed and comply with the supplied DEPI specifications. Their actual files were not attached to this ChatGPT working session, so they cannot be copied into this upload bundle; ensure the team’s final PPT/PDF and infographic image are present in the confirmed scholarship repository and link them from the root README.
+The team leader confirms that the final presentation and infographic are completed and comply with the supplied DEPI specifications. Their actual files must be committed to the confirmed scholarship repository after the source-code integration review.
 
 ## Document map
 
 | Folder / file | Contents |
 |---|---|
 | `00_DEPI_Submission_Mapping.md` | Crosswalk from official DEPI requirements to the documents and evidence. |
-| `01_Project_Planning/` | Filled Project Proposal (DOCX and Markdown), plan, timeline, roles, risks, KPIs. |
-| `02_Literature_Review/` | Research review and lecturer-feedback / grading-rubric record. |
+| `01_Project_Planning/` | Filled Project Proposal (DOCX and Markdown), plan, timeline, roles, risks, KPIs, and team contribution record. |
+| `02_Literature_Review/` | Research review, model card, and lecturer-feedback / grading-rubric record. |
 | `03_Requirements/` | Stakeholders, user stories, use cases, functional and non-functional requirements. |
 | `04_System_Design/` | Architecture, data model, API, UI/UX, and Mermaid diagrams. |
-| `05_Implementation/` | Coding standards, version control, deployment and execution. |
+| `05_Implementation/` | Coding standards, version control, source audit, deployment/monitoring record, and frontend-source handover gap. |
 | `06_Testing/` | Test plan, test cases, and bug/verification reports. |
 | `07_Final_Delivery/` | User manual, final report, presentation outline, infographic checklist, sign-off checklist. |
 

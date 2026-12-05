@@ -1,0 +1,23 @@
+[
+  {
+    "SeniorCitizen": 0,
+    "tenure": 12,
+    "MonthlyCharges": 65.0,
+    "TotalCharges": 780.0,
+    "gender": "Female",
+    "Partner": "No",
+    "Dependents": "No",
+    "PhoneService": "Yes",
+    "MultipleLines": "No",
+    "InternetService": "DSL",
+    "OnlineSecurity": "No",
+    "OnlineBackup": "Yes",
+    "DeviceProtection": "No",
+    "TechSupport": "No",
+    "StreamingTV": "Yes",
+    "StreamingMovies": "No",
+    "Contract": "Month-to-month",
+    "PaperlessBilling": "Yes",
+    "PaymentMethod": "Electronic check"
+  }
+]

@@ -7,7 +7,7 @@
 | Tasneem | Data Engineering | Data preparation, cleaning, validation, and data-quality outputs |
 | Abd Almoneim | Machine Learning | Exploratory/modeling work, model training, evaluation, and model artifact delivery |
 | Gehan | AWS & MLOps | Cloud infrastructure and MLOps integration |
-| Ammar | Project Team Leader; Deployment & Monitoring | Team coordination and official DEPI representation, plus container/API deployment, web delivery integration, HTTPS/reverse proxy, operational monitoring, and related documentation |
+| Ammar Mobark | Project Team Leader; Deployment & Monitoring | Team coordination and official DEPI representation, plus container/API deployment, web delivery integration, HTTPS/reverse proxy, operational monitoring, and related documentation |
 
 ## Responsibility boundaries
 
@@ -25,6 +25,6 @@ The work is integrated rather than completely isolated. Data Engineering supplie
 
 ## Project Team Leader / Official Representative
 
-**Project Team Leader:** Ammar (Deployment & Monitoring).
+**Project Team Leader:** Ammar Mobark (Deployment & Monitoring).
 
 Ammar is the team's designated representative and submission coordinator for the DEPI project. The operational responsibilities remain as listed in the team-role table above.

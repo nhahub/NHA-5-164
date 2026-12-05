@@ -1,0 +1,19 @@
+{
+  "project": "Customer Churn Prediction & MLOps on AWS",
+  "package_type": "clean final source handoff",
+  "package_date": "2026-12-04",
+  "serving_model": "random_forest",
+  "threshold": 0.3290680662655575,
+  "api": "FastAPI",
+  "container": "Docker",
+  "registry": "Amazon ECR",
+  "runtime": "Amazon EC2",
+  "monitoring": [
+    "Amazon CloudWatch Logs",
+    "Metric Filters",
+    "Dashboard",
+    "Alarms"
+  ],
+  "secrets_included": false,
+  "note": "Account-specific IDs and public IPs are deliberately replaced with placeholders in deployment templates."
+}

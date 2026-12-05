@@ -1,0 +1,14 @@
+{
+  "logGroupName": "/customer-churn/api",
+  "filterName": "CustomerChurnServerErrors",
+  "filterPattern": "%status_code.*5[0-9][0-9]%",
+  "metricTransformations": [
+    {
+      "metricName": "ServerErrors",
+      "metricNamespace": "CustomerChurn/API",
+      "metricValue": "1",
+      "defaultValue": 0,
+      "unit": "Count"
+    }
+  ]
+}

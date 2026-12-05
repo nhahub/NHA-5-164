@@ -4,10 +4,10 @@ The DEPI material supplied by the team requests four major handover groups: proj
 
 ## A. Four main handover groups
 
-- [ ] **Project source code:** complete team source code, data preparation/model/API/frontend/deployment files, test scripts, configuration templates, and a usable root README. Do not include credentials, private keys, `.env` files, or customer data.
-- [x] **Project presentation:** team confirms the final PPT/PDF is completed and compliant with DEPI requirements. [ ] Commit the actual presentation file to the approved GitHub repository and link it from the root README.
-- [x] **Project infographic:** team confirms the final infographic is completed and compliant with the official guide, using the track name `AWS & ML Engineer`.
-- [ ] **Project documentation:** upload the complete `docs/` folder, including the filled Project Proposal DOCX and all written documentation.
+- [ ] **Project source code:** the original team ML/data source is in the repository; the final API/Docker/deployment handoff files still need to be merged from the clean source handoff package, and the deployed frontend source must be included if available. Do not include credentials, private keys, `.env` files, or customer personal data.
+- [ ] **Project presentation:** team confirms the final PPT/PDF is completed and compliant with DEPI requirements; commit the actual file to the scholarship repository and link it from the root README.
+- [ ] **Project infographic:** team confirms the final infographic is completed and compliant with the official guide, using the track name `AWS & ML Engineer`; commit the actual single-slide image to the scholarship repository.
+- [x] **Project documentation:** the `docs/` folder and filled Project Proposal DOCX/PDF were pushed in commit `bd1662c` on branch `ammar-deployment-monitoring`.
 
 ## B. Project Planning & Management
 
@@ -50,7 +50,7 @@ The DEPI material supplied by the team requests four major handover groups: proj
 - [ ] CI/CD is documented only if an actual workflow exists.
 - [ ] Root README has installation, system requirements, configuration, local execution, deployed link, and API instructions.
 - [ ] Deployed website link works.
-- [ ] **Critical DEPI rule:** confirm repository is the assigned Skills Dynamix organization repository, not a personal GitHub account. The team leader confirms that `nhahub/NHA-5-164` is the repository assigned for the scholarship project.
+- [x] **Official repository:** the team leader confirms `nhahub/NHA-5-164` is the assigned scholarship repository.
 
 ## G. Testing & Quality Assurance
 
@@ -75,9 +75,9 @@ The DEPI material supplied by the team requests four major handover groups: proj
 - [ ] Team has 4-6 members, or an approved exception. Current recorded team size is four.
 - [x] Project Team Leader is named as the group's spokesperson/submission owner: Ammar.
 - [x] Team confirms the final presentation identifies the required project content and is compliant with DEPI specifications; add the actual PPT/PDF to GitHub.
-- [ ] All final files, including the confirmed-ready presentation and infographic, are uploaded to the scholarship repository `nhahub/NHA-5-164`.
+- [ ] All final files, including the source integration, presentation, and infographic, are uploaded to the scholarship repository `nhahub/NHA-5-164`.
 - [ ] Final commit hash and repository branch are recorded.
 
 ## Known outstanding evidence items
 
-The team confirms that the final presentation and infographic are complete and comply with the DEPI specifications. Their actual files were not included in the SharePoint reference ZIP or documentation package, so they still need to be committed to the approved GitHub repository. Ammar is the confirmed Project Team Leader, and the DEPI track is AWS & ML Engineer. Still insert lecturer feedback/rubric when received, confirm that the final presentation and infographic files are committed to GitHub, and complete dated execution records for tests that have not yet been evidenced.
+The team confirms that the final presentation and infographic are complete and comply with the DEPI specifications; their actual files are not yet present in the GitHub commit reviewed. The documentation folder was pushed in commit `bd1662c` on branch `ammar-deployment-monitoring`. Ammar Mobark is the Project Team Leader, and the DEPI track is AWS & ML Engineer. Remaining items include integrating the complete serving/deployment source handoff, adding the actual frontend source if available, committing the final presentation and infographic, inserting lecturer feedback/rubric when received, and completing dated execution records for tests that have not yet been evidenced.

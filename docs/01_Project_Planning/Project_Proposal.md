@@ -3,9 +3,9 @@
 **Project:** Customer Churn Prediction & MLOps on AWS  
 **Project type:** Academic / DEPI team project  
 **Team size:** 4 members  
-**Project Team Leader:** Ammar (Deployment & Monitoring).  
+**Project Team Leader:** Ammar Mobark (Deployment & Monitoring).  
 **DEPI Track:** AWS & ML Engineer.  
-**Repository:** https://github.com/nhahub/NHA-5-164 (confirm this is the assigned Skills Dynamix organization repository).
+**Official scholarship repository:** https://github.com/nhahub/NHA-5-164 (confirmed by the team leader as the assigned project repository).
 
 ## Objective
 
@@ -32,7 +32,7 @@ Python, Pandas, NumPy, scikit-learn, joblib, FastAPI, HTML, CSS, JavaScript, Doc
 | Gehan | AWS & MLOps | AWS infrastructure and cloud/MLOps integration and configuration. |
 | Ammar | Project Team Leader; Deployment & Monitoring | Team coordination and official DEPI representation, plus API/frontend deployment integration, Docker/ECR/EC2 release, Nginx/HTTPS, CloudWatch monitoring, and deployment documentation. |
 
-**Project Team Leader:** Ammar (Deployment & Monitoring), designated as the team's official representative and submission coordinator.
+**Project Team Leader:** Ammar Mobark (Deployment & Monitoring), designated as the team's official representative and submission coordinator.
 
 ## Four-Week Work Plan
 
@@ -78,7 +78,7 @@ The four weeks below are relative project work packages required by the supplied
 
 ## Items to Confirm Before Submission
 
-1. Confirm that the `nhahub/NHA-5-164` repository is the assigned Skills Dynamix organization repository, as required by the DEPI trainee instructions.
+1. The team leader confirms that `nhahub/NHA-5-164` is the assigned scholarship repository. The team must retain access and keep the final submission files on the required branch or merge them as directed by DEPI.
 2. Add the completed presentation and infographic files to the approved GitHub repository; the team confirms both are ready and comply with the supplied specifications.
 3. Replace this relative four-week work package with actual dates if the original proposal record requires historical dates.
 4. Confirm exact cleaning/duplicate handling, API schema, and test results against code and live evidence.

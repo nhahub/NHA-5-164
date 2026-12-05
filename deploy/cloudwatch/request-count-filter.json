@@ -1,0 +1,14 @@
+{
+  "logGroupName": "/customer-churn/api",
+  "filterName": "CustomerChurnRequestCount",
+  "filterPattern": "{ $.event = \"http_request\" }",
+  "metricTransformations": [
+    {
+      "metricName": "RequestCount",
+      "metricNamespace": "CustomerChurn/API",
+      "metricValue": "1",
+      "defaultValue": 0,
+      "unit": "Count"
+    }
+  ]
+}

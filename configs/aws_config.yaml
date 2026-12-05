@@ -1,0 +1,18 @@
+# Project configuration template. Replace placeholders in your own private deployment environment.
+project:
+  name: customer-churn-mlops
+  version: v1
+
+aws:
+  region: us-east-1
+
+s3:
+  bucket: __S3_BUCKET_NAME__
+  prefixes:
+    raw: v1/raw/
+    processed: v1/processed/
+    models: models/
+    evaluation: evaluation/
+
+sagemaker:
+  execution_role_arn: arn:aws:iam::__AWS_ACCOUNT_ID__:role/SageMakerTelcoChurnExecutionRole
