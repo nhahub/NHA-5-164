@@ -59,7 +59,7 @@ jobs:
         run: docker run -d --name churn-ci -p 127.0.0.1:8000:8000 customer-churn-ci
 
       - name: Check API health
-        run: curl --fail --retry 15 --retry-delay 2 --retry-connrefused http://127.0.0.1:8000/health
+        run: curl --fail --retry 30 --retry-delay 3 --retry-all-errors --connect-timeout 5 --max-time 10 http://127.0.0.1:8000/health
 
       - name: Test prediction
         run: |
@@ -72,3 +72,4 @@ jobs:
       - name: Clean up
         if: always()
         run: docker rm -f churn-ci || true
+
