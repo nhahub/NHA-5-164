@@ -13,15 +13,15 @@ The 14-page `Project DocumentationWith Info-Graph.pdf` is the supplied version t
 
 **Project Team Leader:** Ammar Mobark (Deployment & Monitoring).  
 **DEPI Track:** AWS & ML Engineer.  
-**Presentation and infographic status:** The team confirms that both final assets are completed and comply with the supplied DEPI specifications. The actual files are ready according to the team leader and will be committed after the source-code and documentation audit.
+**Presentation and infographic status:** The team confirms that both final assets are completed and comply with the supplied DEPI specifications. Actual files are present in commit `58bbea1`; independent visual review remains pending.
 
 ## 1. Required final handover items
 
 | Handover item | What must be present in the team repository | Current package status |
 |---|---|---|
-| Project source code | Full working source, data-preparation/model/API/frontend/deployment files, tests, and README | Existing team repository is linked; re-check all member deliverables and deployment files before sign-off. |
-| Project presentation | Actual final PPT/PDF summarizing the problem, methods, architecture, results, challenges, and team contributions | Team confirms the final presentation is completed and complies with the DEPI requirements. Add the actual PPT/PDF file to the approved GitHub repository; the presentation file itself was not part of the SharePoint reference ZIP. |
-| Project infographic | One single-slide infographic image following the official guide | Team confirms the final infographic is completed and complies with the official Info Graphic Template Guide. Add the actual single-slide image file to the approved GitHub repository; the image itself was not part of the SharePoint reference ZIP. |
+| Project source code | Full working source, data-preparation/model/API/frontend/deployment files, tests, and README | Integrated source is present; local testing passed 38/38. AWS operational evidence remains pending. |
+| Project presentation | Actual final PPT/PDF summarizing the problem, methods, architecture, results, challenges, and team contributions | Team confirms the final presentation is completed and complies with the DEPI requirements. Uploaded [PPTX](../presentation/Customer_Churn_MLOps_Presentation.pptx). |
+| Project infographic | One single-slide infographic image following the official guide | Team confirms the final infographic is completed and complies with the official Info Graphic Template Guide. Uploaded [JPEG](../infographic/Customer_Churn_MLOps_Infographic.jpeg). |
 | Project documentation | Planning, proposal, literature review/feedback record, requirements, design, implementation, testing, and final reports | This `docs/` package provides the written documentation; some evidence-dependent fields remain marked for verification. |
 
 **All project documents are required to be uploaded to GitHub.** The infographic is explicitly included in the final-delivery list in the combined Project Documentation with Info-Graph file.
@@ -86,7 +86,7 @@ The older R5 document labels this phase `Lecturer Review`; the updated Project D
 | Coding standards / modularity / error handling | `05_Implementation/Implementation_and_Coding_Standards.md` | Reconcile with actual source code. |
 | Version control repository | `05_Implementation/Version_Control_and_Collaboration.md` | Current known repo URL: `https://github.com/nhahub/NHA-5-164`. |
 | Branching / commit history | Same | Include current branch/commit screenshots or links. |
-| CI/CD | Same | Only claim CI/CD if an actual workflow exists; currently not recorded as implemented. |
+| CI/CD | Same | CI workflow defined for tests and Docker; GitHub run verification pending. AWS deployment is manual. |
 | README / Installation / Configuration / Execution | Root project `README.md` plus `05_Implementation/Deployment_and_Execution_Guide.md` | The root README must be checked and completed in the actual source repository. |
 | Deployed application | `https://customer-churn-demo.duckdns.org` | Add a live link and sanitized screenshots. |
 
@@ -106,7 +106,7 @@ The older R5 document labels this phase `Lecturer Review`; the updated Project D
 | User Manual | `07_Final_Delivery/User_Manual.md` |
 | Technical Documentation | Architecture, data model, API, deployment, and final report files |
 | Final Project Report | `07_Final_Delivery/Final_Report.md` |
-| Project Presentation | Team's actual PPT/PDF | Must be copied into the repository; outline in this package is not the slide deck itself. |
+| Project Presentation | Team's actual PPT/PDF | Actual [PPTX](../presentation/Customer_Churn_MLOps_Presentation.pptx) uploaded; outline is separate. |
 | Video Demonstration | Optional |
 | Project Infographic | Team's actual infographic image | Must be one 16:9 landscape slide image and comply with the separate guide. |
 
@@ -115,9 +115,9 @@ The older R5 document labels this phase `Lecturer Review`; the updated Project D
 - Project groups must have 4-6 members unless an exception is approved. The recorded team has four members, which falls within the stated range.
 - A Project Team Leader must be designated as the team's representative and submitter. The team confirms Ammar Mobark (Deployment & Monitoring) as Project Team Leader.
 - The supplied guide says the company creates each project repository under the official Skills Dynamix organization account and says not to upload to a personal GitHub account. The team leader confirms that `nhahub/NHA-5-164` is the assigned scholarship repository. Use this repository as the required submission destination.
-- The final presentation is reported by the team as complete and compliant; it must show each member's completed work and responsibility. Commit the actual file to the approved repository.
+- The final presentation is reported by the team as complete and compliant; it must show each member's completed work and responsibility. Actual PPTX is uploaded.
 - The supplied roadmap graphic identifies: Team Formation & Planning (Week 5), Instructor Review (Week 7), Requirements Gathering (Weeks 9-10), Analysis & Design (from Week 12), Implementation, Testing, and Release & Final Presentation (Week 21).
 
 ## 10. Critical sign-off items
 
-The team confirms that the presentation and infographic are complete and comply with the supplied specifications. Do not mark the submission complete until the actual source-code repository, actual presentation file, actual infographic image, required written documents, approved GitHub organization, and test evidence have all been uploaded or checked. The Project Team Leader is Ammar.
+The team confirms that the presentation and infographic are complete and comply with the supplied specifications. The source, written documentation, presentation and infographic are present. Local tests and HTTPS API checks passed on 8 December 2026. Final AWS evidence, CI run verification and any required lecturer feedback remain outstanding. The Project Team Leader is Ammar.

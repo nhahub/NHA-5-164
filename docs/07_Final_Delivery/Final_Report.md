@@ -19,7 +19,7 @@ The project addresses the need to transform a tabular customer dataset and a tra
 
 ## 3. Dataset and preparation
 
-The raw IBM Telco Customer Churn sample contains 7,043 records and 21 columns. The `customerID` field is excluded from the model features, leaving 19 predictors and the `Churn` target. The recorded class counts are 5,174 non-churn and 1,869 churn cases (approximately 26.54% churn). `TotalCharges` was converted to numeric, and the prepared data was reported to contain no remaining missing values. A duplicate check reported 22 duplicate rows; the exact treatment of these rows must be reconciled with the final cleaning code before making a removal claim.
+The raw IBM Telco Customer Churn sample contains 7,043 records and 21 columns. The `customerID` field is excluded from the model features, leaving 19 predictors and the `Churn` target. The recorded class counts are 5,174 non-churn and 1,869 churn cases (approximately 26.54% churn). `TotalCharges` was converted to numeric, and the prepared data was reported to contain no remaining missing values. Earlier EDA reported 22 duplicate-like rows; the final validation rejects duplicate IDs and full raw duplicates before removing `customerID`, rather than silently deleting rows.
 
 ## 4. Modeling and evaluation
 
@@ -81,7 +81,7 @@ The final submission should attach dated evidence for the latest build: HTTPS pa
 - Model drift monitoring and automated retraining are not implemented.
 - Model score calibration and business-profit optimization are not established.
 - CloudWatch log retention is 7 days; archive logs separately for longer retention.
-- No formal CI/CD pipeline or SNS notifications are recorded.
+- Repository CI is defined for tests and Docker validation; a successful GitHub run remains to be verified. Cloud deployment is manual and SNS notifications are not recorded.
 
 ## 9. Future improvements
 
@@ -97,3 +97,7 @@ The final submission should attach dated evidence for the latest build: HTTPS pa
 ## 10. Conclusion
 
 The project demonstrates a complete academic path from churn data preparation and model evaluation to a deployed web inference service with cloud monitoring. It provides a working example of model serving and basic MLOps/operations practices on AWS. The solution is a prototype; the limitations above must be addressed before production use.
+
+## 11. Final verification update — 8 December 2026
+
+All 38 local tests passed (3.16 seconds, two dependency deprecation warnings). The local Docker API and public HTTPS API both returned a healthy status and the reference synthetic prediction: score `0.20670137979021821`, threshold `0.3290680662655575`, class `0` (No Churn). Docker logs showed HTTP 200 for both local requests. See [evidence record](../../evidence/README.md). AWS console evidence and GitHub Actions run verification remain pending.

@@ -29,3 +29,10 @@
 - **Fix / workaround:**
 - **Retest evidence:**
 - **Status / owner:**
+
+## Follow-up — 8 December 2026
+
+VER-02: health and prediction routes verified locally and over public HTTPS; exact live OpenAPI exposure still unverified.
+VER-03: missing fields, invalid categories, empty requests and malformed JSON passed local FastAPI integration tests.
+VER-04: final validation rejects duplicate IDs and full raw duplicate rows before removing `customerID`; no silent row removal is implemented.
+VER-01 and VER-05 remain open.

@@ -16,7 +16,11 @@ An academic DEPI team project that prepares the IBM Telco Customer Churn sample 
 - AWS / CloudWatch / Nginx deployment references: [`deploy/`](deploy/README.md)
 - Data splits and model workflow: [`data/processed/`](data/processed/), [`src/`](src/), [`pipelines/`](pipelines/), [`scripts/`](scripts/), and [`notebooks/`](notebooks/)
 - Automated tests: [`tests/`](tests/)
-- Final presentation and infographic: add the actual team-approved files under `presentation/` and `infographic/` after the source-code integration review.
+- Final presentation: [PPTX](presentation/Customer_Churn_MLOps_Presentation.pptx)
+- Final infographic: [JPEG](infographic/Customer_Churn_MLOps_Infographic.jpeg)
+- Frontend: [static HTML snapshot](frontend/index.html) and [Streamlit dashboard](dashboard/app.py)
+- Proposal: [DOCX](docs/01_Project_Planning/Project_Proposal_Filled.docx) / [PDF](docs/01_Project_Planning/Project_Proposal_Filled.pdf)
+- [Final checklist](docs/07_Final_Delivery/Final_Submission_Checklist.md) and [verification evidence](evidence/README.md)
 
 ## Team responsibilities
 
@@ -80,7 +84,7 @@ Start the API locally:
 
 Open `http://127.0.0.1:8000/docs`. The FastAPI service defines `GET /health` and `POST /predict`. Request feature order and validation rules are defined in `models/input_contract.json`.
 
-The `requirements-dev.txt` file adds pytest for the test suite. The SageMaker pipeline definition in `pipelines/` is optional and separate from the deployed EC2 inference service. To author or update that pipeline, install its AWS dependencies in a separate environment (`boto3`, `PyYAML`, and `sagemaker`) and configure the role and S3 bucket placeholders in `configs/`; its runtime execution was not verified as part of the deployed demo.
+The `requirements-dev.txt` file adds pytest and HTTPX for the test suite. The SageMaker pipeline definition in `pipelines/` is optional and separate from the deployed EC2 inference service. To author or update that pipeline, install its AWS dependencies in a separate environment (`boto3`, `PyYAML`, and `sagemaker`) and configure the role and S3 bucket placeholders in `configs/`; its runtime execution was not verified as part of the deployed demo.
 
 ## Docker
 
@@ -107,13 +111,13 @@ CloudWatch log group: `/customer-churn/api` (7-day retention). This retention ap
 
 ## Source reproducibility note
 
-The clean source handoff includes the API, model artifacts, training/evaluation modules, deployment helpers, and CloudWatch templates. The deployed static frontend files were not included in the clean source handoff archive. Add the actual local frontend/dashboard HTML/CSS/JavaScript files to the repository before claiming that the complete web interface can be rebuilt from GitHub alone. The active public demo was separately confirmed working by the team.
+Commit `58bbea1` contains the integrated API, model, training/evaluation, deployment templates, static frontend snapshot captured on 5 December 2026, and separate Streamlit dashboard. The active Nginx configuration and AWS security-group rules still require verification. `models/` is the canonical serving-artifact directory. The original matching artifacts under `abdalmoneim_ml/artifacts/` are retained for team contribution traceability.
 
 ## Implemented scope and limitations
 
 - No separate relational or NoSQL database stores customer records.
 - A SageMaker pipeline definition and S3 workflow support files are present, but the verified live inference deployment is FastAPI on EC2; do not claim a SageMaker real-time endpoint was deployed.
-- No GitHub Actions CI/CD workflow is included in the reviewed handoff.
+- Repository CI is defined in `.github/workflows/ci.yml` for automated tests and Docker validation. A successful GitHub Actions run is still pending verification. AWS deployment remains manual.
 - No application authentication, rate limiting, automated model retraining, or SNS alarm email/SMS integration is recorded as implemented.
 - Use synthetic/demo data only; do not submit personal or confidential customer data.
 
@@ -123,3 +127,10 @@ The clean source handoff includes the API, model artifacts, training/evaluation 
 - Use EC2 instance roles, not long-lived AWS keys.
 - Keep port 8000 local to the EC2 host and permit only the intended public web ports.
 - `joblib` artifacts are pickle-based; load only a trusted model artifact with its matching metadata and checksum.
+
+## Final validation (8 December 2026)
+
+- Python 3.13.17 / Windows: 38 tests passed, zero failures, two dependency deprecation warnings (3.16 seconds).
+- Local Docker build completed using cached layers; the API started and returned HTTP 200 for health and synthetic prediction.
+- Public HTTPS API health and synthetic prediction also succeeded, with the same model score and classification as the local container.
+- See [test report](evidence/test-results.xml) and [verification record](evidence/README.md). CloudWatch evidence, live network configuration and a successful GitHub Actions run remain to be verified.

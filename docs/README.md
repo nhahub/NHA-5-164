@@ -1,9 +1,9 @@
 # Customer Churn Prediction & MLOps on AWS - DEPI Submission Documentation
 
-**Documentation package version:** 3.2  
-**Prepared:** 5 December 2026  
-**Project:** Customer Churn Prediction & MLOps on AWS  
-**Scholarship repository (confirmed by the team leader):** https://github.com/nhahub/NHA-5-164  
+**Documentation package version:** 3.3
+**Prepared:** 8 December 2026
+**Project:** Customer Churn Prediction & MLOps on AWS
+**Scholarship repository (confirmed by the team leader):** https://github.com/nhahub/NHA-5-164
 **Live demonstration:** https://customer-churn-demo.duckdns.org
 
 ## Why this package exists
@@ -19,7 +19,7 @@ It covers the written project documentation from planning through design, implem
 3. **Project infographic** - exactly one landscape 16:9 slide image, minimum 1920 x 1080, following `07_Final_Delivery/Infographic_Compliance_Checklist.md`.
 4. **Project documentation** - this `docs/` folder, including the filled official proposal form.
 
-The team leader confirms that the final presentation and infographic are completed and comply with the supplied DEPI specifications. Their actual files must be committed to the confirmed scholarship repository after the source-code integration review.
+The team leader confirms that the final presentation and infographic are completed and comply with the supplied DEPI specifications. The actual [presentation](../presentation/Customer_Churn_MLOps_Presentation.pptx) and [infographic](../infographic/Customer_Churn_MLOps_Infographic.jpeg) were uploaded in commit `58bbea1`; independent visual verification remains pending.
 
 ## Document map
 
@@ -48,8 +48,8 @@ The team leader confirms that the final presentation and infographic are complet
 ## Important boundaries and facts to preserve
 
 - The data is a public/sample dataset, not a live telecom provider database.
-- The 22 duplicate rows were detected during inspection; the exact treatment must be checked in the final cleaning code before writing that they were removed.
-- No formal CI/CD pipeline, customer authentication, rate limiting, autoscaling, automated model retraining, or SNS email/SMS alert delivery is recorded as implemented.
+- Earlier EDA reported 22 duplicate-like rows. Final validation rejects duplicate customer IDs and full raw duplicates before removing `customerID`; it does not silently delete rows.
+- Repository CI is defined for tests and Docker validation; GitHub run results remain pending and AWS deployment is manual. Customer authentication, rate limiting, autoscaling, automated retraining and SNS delivery are not recorded as implemented.
 - Latency/uptime values in the KPI document are proposed targets unless supported by measurement logs.
 - The 7-day retention setting applies to CloudWatch logs, not to website runtime.
 - The public demo should be used with synthetic/sample input only.
@@ -57,10 +57,10 @@ The team leader confirms that the final presentation and infographic are complet
 ## DEPI-specific items still requiring confirmation
 
 1. **GitHub repository:** the team leader confirms that `nhahub/NHA-5-164` is the repository assigned for this scholarship project. Use this repository as the submission destination.
-2. **Presentation and infographic upload:** the team confirms both assets are complete and compliant; add the actual PPT/PDF and single-slide image to the approved repository and link them from the root README.
+2. **Presentation and infographic:** both actual assets are uploaded and linked; compliance is team-confirmed, not independently visually audited.
 3. **Lecturer feedback and grade rubric:** add actual feedback and official grading weights only when received.
 4. **Test evidence:** execute outstanding test cases and attach dated, sanitized results.
 
 ## Repository upload
 
-Copy this `docs/` folder into the confirmed scholarship repository. Add links to `docs/README.md`, the actual presentation file, and the actual infographic image in the repository root `README.md`. Commit with a descriptive message and record the final branch and commit hash. Never upload AWS credentials, private keys, `.env` files, access tokens, or real customer personal data.
+The documentation and final assets are already uploaded in `58bbea1`. See the root README, [evidence record](../evidence/README.md) and [final checklist](07_Final_Delivery/Final_Submission_Checklist.md) for validation and remaining sign-off items. Never upload AWS credentials, private keys, `.env` files, access tokens, or real customer personal data.

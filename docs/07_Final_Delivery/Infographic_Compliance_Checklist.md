@@ -2,7 +2,7 @@
 
 ## Team confirmation
 
-The team confirms that the infographic is already completed and complies with the official DEPI Info Graphic Template Guide. The confirmed track name is **AWS & ML Engineer**, and the Project Team Leader is **Ammar**. The actual artwork was not included in the SharePoint reference ZIP or this documentation package, so this document records the agreed requirements; it is not a claim that the assistant independently inspected the image. The remaining handover action is to commit the finished image to the approved GitHub repository.
+The team confirms that the infographic is already completed and complies with the official DEPI Info Graphic Template Guide. The confirmed track name is **AWS & ML Engineer**, and the Project Team Leader is **Ammar**. The actual artwork was not included in the SharePoint reference ZIP or this documentation package, so this document records the agreed requirements; it is not a claim that the assistant independently inspected the image. The actual JPEG is uploaded in commit `58bbea1`. The checks below are team confirmations, not an independent visual inspection.
 
 ## Mandatory content / identity
 
@@ -52,6 +52,6 @@ The team confirms that the infographic is already completed and complies with th
 - [x] Do not show an application database, Kubernetes, CI/CD, model retraining, authentication, an LLM, or an unimplemented feature as if it were deployed.
 - [x] Do not label the model score as a calibrated churn probability.
 
-## File to add to GitHub
+## Submitted file
 
-The team confirms the final infographic file is ready. Commit the finished infographic as one image file (PNG preferred) in `docs/07_Final_Delivery/` or a clearly named `assets/` folder, and reference it from the root README and final submission checklist. Include the editable source slide if available.
+The [uploaded JPEG](../../infographic/Customer_Churn_MLOps_Infographic.jpeg) is linked in the root README and final submission checklist. Independent visual compliance review remains pending.

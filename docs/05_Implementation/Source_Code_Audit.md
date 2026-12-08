@@ -29,3 +29,11 @@
 - Reconcile the Nginx reference template with the active EC2 configuration before reuse.
 - Run tests with the pinned package versions and save dated evidence.
 - Add the actual team-approved presentation and infographic as the final two repository assets.
+
+## Follow-up verification — 8 December 2026
+
+The original audit above records the pre-integration handoff and historical environment mismatch. Commit `58bbea1` subsequently included the integrated source, frontend, dashboard, final PPTX and JPEG infographic.
+
+A fresh Python 3.13.17 Windows environment with pinned requirements passed all 31 original repository tests. Seven new FastAPI integration tests were added; the full suite then passed 38/38 in 3.16 seconds (two dependency deprecation warnings, no failures). Local Docker build (cached layers) and local health/prediction smoke checks succeeded. Public HTTPS API checks returned the same synthetic prediction. See [evidence](../../evidence/README.md).
+
+CI is defined but its GitHub execution remains pending verification. Exact AWS network configuration and monitoring evidence remain pending. The historical mismatched-environment test count is not directly comparable with the current repository suite.

@@ -23,7 +23,7 @@ A commit recorded in the project history was:
 - Commit: `e077563`
 - Message: `Add customer churn ML pipeline and deployment artifacts`
 
-Confirm this commit still exists in the team's repository and add the final documentation commit hash before submission.
+The verified delivery history contains `e077563`, `bd1662c` and `58bbea1`, all uploaded by the team leader. The default branch is `ammar-deployment-monitoring`. Preserve authentic individual contribution records; do not fabricate commits or authorship.
 
 ## 4. Commit message conventions
 
@@ -37,7 +37,7 @@ Examples:
 
 ## 5. CI/CD status
 
-A fully automated CI/CD pipeline is **not recorded** in the known implementation. The deployment process should be documented as a manual container-image release unless the repository's GitHub Actions or other automation configuration proves otherwise.
+Repository CI is defined in `.github/workflows/ci.yml` for automated tests and Docker validation. A successful GitHub Actions run remains to be verified. Deployment to AWS is manual; no automatic cloud release is claimed.
 
 ## 6. Collaboration evidence to include
 

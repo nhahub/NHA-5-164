@@ -26,3 +26,16 @@
 | Test ID | Date/time | Tester | Build/image tag | Result (Pass/Fail/Blocked) | Evidence link | Issue ID / notes |
 |---|---|---|---|---|---|---|
 | | | | | | | |
+
+## Verified execution update — 8 December 2026
+
+| Test | Environment | Result | Evidence |
+|---|---|---|---|
+| TC-02 | Public HTTPS API | Pass | [Verification record](../../evidence/README.md) |
+| TC-04 | Public HTTPS API and local Docker | Pass | Same reference synthetic prediction |
+| TC-05 | Local FastAPI TestClient | Pass | [JUnit report](../../evidence/test-results.xml) |
+| TC-06 | Local FastAPI TestClient | Pass | JUnit report |
+| TC-07 | Local FastAPI TestClient | Pass | JUnit report |
+| Automated suite | Windows, Python 3.13.17 | 38 passed, 0 failed | JUnit report |
+
+Tester: Ammar (team leader). Baseline source commit: `58bbea1` plus seven locally added API tests. This record does not establish a new browser UI test, live AWS security-group check, or CloudWatch alarm test.
