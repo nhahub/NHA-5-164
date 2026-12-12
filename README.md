@@ -28,7 +28,7 @@ An academic DEPI team project that prepares the IBM Telco Customer Churn sample 
 |---|---|---|
 | Tasneem | Data Engineering | Data inspection, EDA, cleaning, validation, and preparation |
 | Abd Almoneim | Machine Learning | Model experimentation, selection, evaluation, and artifacts |
-| Gehan | AWS & MLOps | AWS infrastructure, S3/IAM organization, and ML workflow integration |
+| Gehan &Tasneem | AWS & MLOps | AWS infrastructure, S3/IAM organization, and ML workflow integration |
 | Ammar Mobark | Deployment & Monitoring / Team Leader | FastAPI serving, Docker, ECR, EC2, Nginx/HTTPS integration, CloudWatch monitoring, and submission coordination |
 
 ## Dataset and model
